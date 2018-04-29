@@ -1,5 +1,3 @@
-# Obstáculos
-
 ## Fixos
 
 ### Espinho e Chão de Lava
