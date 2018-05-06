@@ -7,6 +7,7 @@
 * FUNDO1
 * Barra de progresso no jogo (desc: cada checkpoint é um ponto, a cabeça do personagem fica no último checkpoint)
 * Texto de Morte (desc: conta quantas mortes do total)
+* Texto de Moedas (desc: porcentagem de moedas coletadas até o momento)
 * Botão de Reset de Save (to: Menu Principal, desc: Apaga o save)
 * Botão de Play (to: Tela do Jogo)
 
