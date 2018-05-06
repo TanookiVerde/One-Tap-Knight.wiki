@@ -1,4 +1,3 @@
-# Telas
 ## Tela Inicial (Menu Principal)
 * FUNDO1
 * Botão de Play (to: Tela do Jogo)
