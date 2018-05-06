@@ -1,21 +1,22 @@
-* _Menu Principal, Tela de Progresso compartilham o mesmo fundo (FUNDO1)_
-* _Tela de Jogo e Tela de Game Over compartilham o mesmo fundo (JOGO1)_
-
 # Telas
 ## Tela Inicial (Menu Principal)
+* FUNDO1
 * Botão de Play (to: Tela do Jogo)
 * Botão de Ver Progresso (to: Tela de Progresso)
 
 ## Tela de Progresso
+* FUNDO1
 * Barra de progresso no jogo (desc: cada checkpoint é um ponto, a cabeça do personagem fica no último checkpoint)
 * Texto de Morte (desc: conta quantas mortes do total)
 * Botão de Reset de Save (to: Menu Principal, desc: Apaga o save)
 * Botão de Play (to: Tela do Jogo)
 
 ## Tela do Jogo
+* JOGO1
 * Jogo em si.
 
 ## Tela de Game Over
+* JOGO1
 * Botão de Restart (to: Tela do Jogo)
 * Botão de Menu (to: Menu Principal)
 
